@@ -1,0 +1,39 @@
+.sidebar {
+  width: 260px;
+  min-height: 100vh;
+  padding: 24px 20px;
+  background: linear-gradient(180deg, #0f172a 0%, #111827 100%);
+  color: #f8fafc;
+  border-right: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.sidebar h2 {
+  font-size: 1.6rem;
+  margin-bottom: 28px;
+  color: #f8fafc;
+}
+
+.sidebar ul {
+  list-style: none;
+  display: grid;
+  gap: 12px;
+}
+
+.sidebar li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+}
+.sidebar-nav li {
+  cursor: pointer;
+}
